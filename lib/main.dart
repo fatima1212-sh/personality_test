@@ -1,20 +1,14 @@
 import 'package:flutter/material.dart';
+import 'package:personality_test/test.dart';
 
 void main() {
-  runApp(const MainApp());
+  runApp(const PersonalityTest());
 }
 
-class MainApp extends StatelessWidget {
-  const MainApp({super.key});
-
+class PersonalityTest extends StatelessWidget {
+  const PersonalityTest({super.key});
   @override
   Widget build(BuildContext context) {
-    return const MaterialApp(
-      home: Scaffold(
-        body: Center(
-          child: Text('Hello World!'),
-        ),
-      ),
-    );
+    return const MaterialApp(home: PersonalityTestApp());
   }
 }
